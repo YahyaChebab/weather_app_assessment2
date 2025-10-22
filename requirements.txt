@@ -1,0 +1,11 @@
+# Core system and standard libraries (no need to install)
+# os
+# sys
+# csv
+# datetime
+# sqlite3
+
+# External libraries
+requests
+PyQt5
+python-dotenv
